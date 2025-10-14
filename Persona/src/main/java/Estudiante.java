@@ -1,7 +1,7 @@
 
 import com.mycompany.persona.Persona;
 
-public abstract class Estudiante extends Persona {
+public class Estudiante extends Persona {
     
     public Estudiante(String nombre) {
         super(nombre);
